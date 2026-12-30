@@ -1,9 +1,3 @@
-! name: Copycats removal
-! description: Rerank results to remove “copycat” content (e.g. StackOverflow threads or GitHub translations).
-! public: true
-! author: Goggles 101
-! avatar: #414040
-
 ! StackOverflow translations
 $discard,site=alltodev.com
 $discard,site=amuddycup.com
